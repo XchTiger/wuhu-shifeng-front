@@ -1,0 +1,26 @@
+<view class="container">
+  <view class="title">
+    <text>{{peakName}} 打卡</text>
+  </view>
+
+  <!-- 图片上传区域 -->
+  <view class="img-box">
+    <view class="img-item" wx:for="{{imgList}}" wx:key="*this">
+      <image src="{{item.tempFilePath}}" mode="aspectFill"></image>
+    </view>
+    <view class="add-btn" bindtap="chooseImage" wx:if="{{imgList.length < 9}}">
+      <text>+</text>
+      <text class="tip">上传打卡照片</text>
+    </view>
+  </view>
+
+  <!-- 定位 -->
+  <view class="location-box">
+    <text class="loc-icon">📍</text>
+    <text class="loc-text">{{location || '获取当前定位'}}</text>
+    <button class="loc-btn" bindtap="getLocation">定位</button>
+  </view>
+
+  <!-- 提交按钮 -->
+  <button class="submit-btn" bindtap="submitCheckin">提交打卡</button>
+</view>

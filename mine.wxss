@@ -1,0 +1,52 @@
+page {
+  background-color: #f7f8fa;
+  padding: 30rpx;
+}
+.user-card {
+  background: linear-gradient(135deg,#007aff,#409eff);
+  border-radius: 20rpx;
+  padding: 40rpx;
+  display: flex;
+  align-items: center;
+  margin-bottom: 40rpx;
+}
+.avatar {
+  width: 100rpx;
+  height: 100rpx;
+  border-radius: 50%;
+  margin-right: 30rpx;
+}
+.user-name {
+  font-size: 34rpx;
+  color: #fff;
+  font-weight: bold;
+}
+.mine-title {
+  font-size: 32rpx;
+  font-weight: bold;
+  margin-bottom: 20rpx;
+}
+.checkin-list {
+  height: calc(100vh - 320rpx);
+}
+.checkin-item {
+  background: #fff;
+  border-radius: 16rpx;
+  padding: 30rpx;
+  margin-bottom: 20rpx;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.peak-name {
+  font-size: 28rpx;
+  flex: 1;
+}
+.status {
+  font-size: 26rpx;
+  margin-right: 20rpx;
+}
+.time {
+  font-size: 22rpx;
+  color: #999;
+}

@@ -1,0 +1,24 @@
+<view class="container">
+  <!-- 顶部标题 -->
+  <view class="header">
+    <text class="title">🏔️ 芜湖十峰登山打卡</text>
+    <text class="sub">挑战芜湖十峰，登顶打卡排行</text>
+  </view>
+
+  <!-- 山峰列表 -->
+  <scroll-view class="scroll-box" scroll-y>
+    <view wx:for="{{peaks}}" wx:key="_id" class="peak-card" bindtap="goCheckin" data-id="{{item._id}}" data-name="{{item.name}}">
+      <view class="peak-left">
+        <view class="peak-name">{{item.name}}</view>
+        <view class="peak-tag">
+          <text class="tag-item">海拔 {{item.height}}m</text>
+          <text class="tag-item">{{item.difficulty}}</text>
+        </view>
+        <view class="peak-desc">{{item.desc}}</view>
+      </view>
+      <view class="peak-right">
+        <text class="tip">去打卡</text>
+      </view>
+    </view>
+  </scroll-view>
+</view>

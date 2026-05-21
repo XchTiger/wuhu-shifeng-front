@@ -1,0 +1,14 @@
+<view class="container">
+  <view class="title">🏆 打卡排行榜</view>
+
+  <view class="rank-list">
+    <view class="rank-item" wx:for="{{rankList}}" wx:key="_id">
+      <view class="rank-num {{index < 3 ? 'top3' : ''}}">{{index+1}}</view>
+      <view class="user-info">
+        <image class="avatar" src="{{item.avatarUrl}}" mode="aspectFill"></image>
+        <text class="nickname">{{item.nickName}}</text>
+      </view>
+      <view class="count">打卡 {{item.checkinCount}} 座</view>
+    </view>
+  </view>
+</view>

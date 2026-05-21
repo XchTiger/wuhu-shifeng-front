@@ -1,0 +1,19 @@
+<view class="container">
+  <view class="user-card">
+    <image class="avatar" src="{{userInfo.avatarUrl}}"></image>
+    <view class="user-name">{{userInfo.nickName}}</view>
+  </view>
+
+  <view class="mine-title">我的打卡记录</view>
+  <scroll-view class="checkin-list" scroll-y>
+    <view class="checkin-item" wx:for="{{myCheckin}}" wx:key="_id">
+      <view class="peak-name">{{item.peakName}}</view>
+      <view class="status">
+        <text wx:if="{{item.status===1}}">待审核</text>
+        <text wx:if="{{item.status===2}}" style="color:#07c160">已通过</text>
+        <text wx:if="{{item.status===3}}" style="color:#f56c6c">已驳回</text>
+      </view>
+      <view class="time">{{item.createTime}}</view>
+    </view>
+  </scroll-view>
+</view>

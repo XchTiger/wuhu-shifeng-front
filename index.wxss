@@ -1,0 +1,79 @@
+page {
+  background-color: #f7f8fa;
+  font-family: "PingFang SC", sans-serif;
+}
+
+.container {
+  padding: 20rpx;
+}
+
+.header {
+  text-align: center;
+  margin: 30rpx 0;
+}
+
+.title {
+  font-size: 42rpx;
+  font-weight: bold;
+  color: #222;
+}
+
+.sub {
+  font-size: 26rpx;
+  color: #666;
+  display: block;
+  margin-top: 10rpx;
+}
+
+.scroll-box {
+  height: calc(100vh - 200rpx);
+}
+
+.peak-card {
+  background: #fff;
+  border-radius: 20rpx;
+  padding: 30rpx;
+  margin-bottom: 20rpx;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2rpx 12rpx rgba(0,0,0,0.05);
+}
+
+.peak-left {
+  flex: 1;
+}
+
+.peak-name {
+  font-size: 34rpx;
+  font-weight: bold;
+  color: #333;
+}
+
+.peak-tag {
+  display: flex;
+  gap: 15rpx;
+  margin: 12rpx 0;
+}
+
+.tag-item {
+  font-size: 24rpx;
+  background: #e8f4ff;
+  color: #007aff;
+  padding: 6rpx 14rpx;
+  border-radius: 12rpx;
+}
+
+.peak-desc {
+  font-size: 26rpx;
+  color: #666;
+  line-height: 1.5;
+}
+
+.peak-right .tip {
+  font-size: 26rpx;
+  color: #007aff;
+  padding: 10rpx 20rpx;
+  border: 1rpx solid #007aff;
+  border-radius: 16rpx;
+}
